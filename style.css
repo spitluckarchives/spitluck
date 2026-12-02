@@ -2,7 +2,7 @@ body {
   font-family: 'Times New Roman', Times, serif;
   font-style: oblique;
   background-color: #240311;
-  background: linear-gradient(#240303, #5c0d15);
+  background: linear-gradient(#240303, #760e19);
   min-height: 100vh;
   margin: 0;
   text-align: center;
@@ -17,8 +17,8 @@ h1 {
   font-family: 'Times New Roman', Times, serif;
   font-style: normal;
   text-decoration: none;
-  margin-block: 50px;
-  font-size: 40px;
+  margin-top: 50px;
+  font-size: 60px;
 }
 
 h2 {
@@ -26,13 +26,16 @@ h2 {
   font-family: 'Times New Roman', Times, serif;
   font-style: normal;
   text-decoration: none;
-  line-height: 35px;
+  font-size: 26px;
+  line-height: 5px;
+  margin-bottom: 70px;
 }
 
 h3 {
   color: #ffffff;
-  font-family: serif;
+  font-family: 'Times New Roman', Times, serif;
   font-style: normal;
+  text-decoration: none;
   line-height: 30px;
 }
 
@@ -40,11 +43,12 @@ p {
   color: #ffffff;
   font-family: 'Times New Roman', Times, serif;
   font-style: normal;
+  font-size: 18px;
   line-height: 40px;
 }
 
 a {
-  color: rgb(226, 144, 156);
+  color: #e2909c;
 }
 
 /* Style the links inside the navigation bar */
@@ -66,4 +70,11 @@ a {
 .home-logo {
   margin-block: 28px;
   margin-top: 50px;
+}
+
+.develop-note {
+  background-color: #e2909c;
+  border-style: solid;
+  border-width: 2px;
+  margin-inline: 20px;
 }
